@@ -1,0 +1,66 @@
+﻿@{
+    ViewData["Title"] = "Calculator";
+}
+@section Scripts {
+    <script src="~/js/calculator.js"></script>
+}
+
+<div class="container mt-4">
+    <div class="row justify-content-center">
+        <div class="col-md-8 col-lg-6">
+            <div class="card shadow-sm">
+                <div class="card-header bg-info text-white">
+                    <h1 class="display-5 mb-0" style="text-align: center">Stained Glass Tutoring Calculator</h1>
+                </div>
+                <div class="card-body">
+                    <p class="mb-4">
+                        Learn the timeless art of stained glass creation! I offer personalized 
+                        one-on-one tutoring sessions where you'll learn cutting, soldering, 
+                        and design techniques to create beautiful stained glass pieces.
+                    </p>
+
+                    <!-- Pricing Information Box -->
+                    <div class="bg-light border rounded p-3 mb-4 text-center">
+                        <div class="text-muted small mb-1">HOURLY RATE</div>
+                        <div class="h3 text-info mb-0">$20.00</div>
+                        <input type="hidden" id="costPerHour" value="20">
+                    </div>
+
+                    <form id="calculatorForm">
+                        <!-- Hours Input -->
+                        <div class="mb-4">
+                            <label for="hoursNeeded" class="form-label fw-bold">
+                                How many hours do you need?
+                            </label>
+                            <input type="number" class="form-control form-control-lg" id="hoursNeeded" placeholder="e.g., 2.5" min="0.5">
+                            <div class="text-danger small mt-2" id="errorMessage" style="display: none;">
+                                Please enter a positive number of hours
+                            </div>
+                        </div>
+
+                        <!-- Calculate Button -->
+                        <div class="d-grid mb-4">
+                            <button type="submit" class="btn btn-info btn-lg text-white" id="calculate">
+                                Calculate Total Cost
+                            </button>
+                        </div>
+
+                        <!-- Total Cost Result (Hidden Initially) -->
+                        <div id="resultSection" style="display: none;">
+                            <div class="alert alert-success text-center" role="alert">
+                                <div class="small text-muted mb-1">TOTAL COST</div>
+                                <div class="h2 mb-0" id="totalCost">$0.00</div>
+                            </div>
+                        </div>
+                    </form>
+
+                    <div class="text-center mt-4">
+                        <a asp-controller="Home" asp-action="Index" class="btn btn-outline-secondary">
+                            ← Back to Home
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div><br/><br/>
+</div>

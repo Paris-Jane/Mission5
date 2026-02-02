@@ -1,0 +1,61 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+}
+
+<div class="container mt-4">
+    <!-- Hero Section -->
+    <div class="text-center mb-5">
+        <h1 class="display-4 mb-3">The Art of Stained Glass</h1>
+        <p class="lead text-muted">Creating beauty through light and color</p>
+    </div>
+
+    <!-- Image Gallery -->
+    <div class="row mb-5">
+        <div class="col-md-6 mb-3">
+            <img src="https://images.unsplash.com/photo-1582555172866-f73bb12a2ab3?w=800" 
+                 class="img-fluid rounded shadow-sm" 
+                 alt="Colorful stained glass window">
+        </div>
+        <div class="col-md-6 mb-3">
+            <img src="https://images.unsplash.com/photo-1580130732478-a4e3f2d9e4aa?w=800" 
+                 class="img-fluid rounded shadow-sm" 
+                 alt="Stained glass art piece">
+        </div>
+    </div>
+
+    <!-- Content Section -->
+    <div class="row justify-content-center">
+        <div class="col-lg-10">
+            <div class="card shadow-sm mb-4">
+                <div class="card-body p-4">
+                    <h2 class="h4 mb-3 text-info">Welcome to My Stained Glass Studio</h2>
+                    
+                    <p>
+                        Stained glass is an ancient art form that transforms ordinary light into 
+                        extraordinary beauty. Each piece tells a story through vibrant colors, 
+                        intricate patterns, and the dance of light through carefully selected glass.
+                    </p>
+                    
+                    <p>
+                        I've been crafting stained glass for over 10 years, creating everything from 
+                        traditional window panels to contemporary art pieces. My work combines 
+                        time-honored techniques like copper foil and lead came with modern design 
+                        sensibilities to create unique, luminous artwork.
+                    </p>
+                    
+                    <p class="mb-0">
+                        Whether you're interested in learning this beautiful craft or commissioning 
+                        a custom piece for your home, I'd love to share my passion for stained glass 
+                        with you. Check out the tutoring calculator to learn more about private lessons!
+                    </p>
+                    
+                    <div class="text-center mt-4">
+                        <a asp-controller="Home" asp-action="Calculator" class="btn btn-outline-secondary">
+                            Calculate Tutoring Costs
+                        </a>
+                    </div>
+                </div>
+            </div><br/><br/>
+        </div>
+    </div>
+</div>
